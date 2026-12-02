@@ -10,4 +10,4 @@ Generic, vendor-neutral AI roles, architecture blueprints, and engineering check
 - `docs/roles/` – Compact system prompts for constrained LLMs
 - `docs/blueprints/` – System architecture patterns, trade-offs, and Mermaid diagrams
 - `docs/checklists/` – Engineering, security, and review checklists
-- `docs/_templates/` – Authoring templates
+- `docs/templates/` – Authoring templates
