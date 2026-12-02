@@ -1,0 +1,56 @@
+site_name: AI Work Toolkit
+site_description: Generic AI roles, system architecture blueprints, and engineering checklists
+site_url: https://kitube.github.io/ai-work-toolkit/
+repo_url: https://github.com/Kitube/ai-work-toolkit
+repo_name: Kitube/ai-work-toolkit
+
+theme:
+  name: material
+  custom_dir: overrides
+  palette:
+    - scheme: default
+      primary: slate
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: slate
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+
+nav:
+  - Home: index.md
+  - Roles:
+      - Architecture Reviewer: roles/architecture-reviewer.md
+  - Blueprints:
+      - Secure API Integration: blueprints/secure-api-integration.md
+  - Checklists:
+      - Pre-AI Sanitization: checklists/pre-ai-sanitization.md
+  - Templates:
+      - Role Template: _templates/role-template.md
+      - Blueprint Template: _templates/blueprint-template.md
